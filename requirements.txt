@@ -1,0 +1,10 @@
+# PipelineGuard dependencies
+mcp>=1.0.0            # MCP Python SDK — client for mcp-server-datahub
+acryl-datahub>=1.0.0  # DataHub Python SDK — used for lineage write-back (no MCP mutation tool for lineage)
+python-dotenv>=1.0.0  # loads .env for local dev config
+pydantic>=2.0.0
+sqlparse>=0.5.0       # transitive requirement of DataHubClient.lineage.add_lineage(column_lineage="auto_fuzzy")
+sqlglot>=25.0.0       # transitive requirement of DataHubClient.lineage.add_lineage(column_lineage="auto_fuzzy")
+patchy>=2.8.0          # transitive requirement of DataHubClient.lineage.add_lineage(column_lineage="auto_fuzzy") — more may surface; see write_lineage() docstring
+
+google-genai>=1.0.0   # Gemini API — code generation
